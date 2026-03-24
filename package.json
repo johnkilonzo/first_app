@@ -1,0 +1,6 @@
+{
+  "dependencies": {
+    "claude": "^0.1.2",
+    "numpy": "^0.0.1"
+  }
+}
